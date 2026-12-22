@@ -1,0 +1,1 @@
+These chart-ready summary values are reproduced from the existing humanised Stage 1 EDA report. They were not recalculated from DATA-001 in this packaging step because the source workbook was not available in the current file set. Re-run src/eda_analysis.py against the authorised workbook and reconcile values before final submission.
